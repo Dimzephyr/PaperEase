@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaperEase 2.0"
+  short_description: "科研论文论证与写作指导，核对证据、安排章节、精修语言并复核改动"
+  default_prompt: "使用 $paperease-v2 指出最影响读者判断的地方，按证据和我的意图指导修改。"

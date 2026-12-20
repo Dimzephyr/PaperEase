@@ -1,13 +1,13 @@
 <div align="center">
 
-  <h1>PaperEase</h1>
+  <h1>PaperEase 2.0</h1>
   <h3>证据驱动的科研写作助手</h3>
   <p><b>让研究贡献清晰、有力地呈现。</b><br>提炼核心贡献 · 串联研究证据 · 精修学术英语</p>
 
   <p>
     <a href="LICENSE"><img alt="License: CC BY-NC 4.0" src="https://img.shields.io/badge/license-CC_BY--NC_4.0-2563eb"></a>
     <a href="#installation"><img alt="Install for Codex" src="https://img.shields.io/badge/agent-Codex-111827"></a>
-    <a href="#guides"><img alt="5 writing guides" src="https://img.shields.io/badge/writing_guides-5-0d9488"></a>
+    <a href="#guides"><img alt="6 writing guides" src="https://img.shields.io/badge/writing_guides-6-0d9488"></a>
     <a href="README_EN.md"><img alt="中文 | English" src="https://img.shields.io/badge/language-中文%20%7C%20English-6366f1"></a>
   </p>
 
@@ -21,6 +21,10 @@
   </p>
 
 </div>
+
+**[下载 v2.0.1](https://github.com/Dimzephyr/PaperEase/releases/download/v2.0.1/PaperEase-2.0.1.zip)** · [新版写作指导](skills/paperease-v2/SKILL.md)
+
+解压后将整个 `paperease-v2` 文件夹放入技能目录。使用 `$paperease-v2` 核对主张与证据、减少重复自辩，并在多轮修改中保留必要限定。[原版](skills/paperease/SKILL.md) 仍可通过 `$paperease` 使用，两个版本可以并存。
 
 ---
 
@@ -56,11 +60,11 @@
 
 ## 2. 快速开始
 
-安装后，把材料或原稿交给 Agent，并在请求中写明 `$paperease` 或 `PaperEase`：
+安装后，把材料或原稿交给 Agent，并在请求中写明 `$paperease-v2` 或 `PaperEase`：
 
 | 想做什么 | 可以直接复制的请求 |
 |---|---|
-| **从材料起草摘要** | `使用 $paperease，根据以下研究材料写一段 200 词以内的英文摘要，突出核心发现与研究意义。` |
+| **从材料起草摘要** | `使用 $paperease-v2，根据以下研究材料写一段 200 词以内的英文摘要，突出核心发现与研究意义。` |
 | **梳理 Introduction** | `使用 PaperEase 重组这段 Introduction，建立清楚的问题主线，让已有证据自然引出本文贡献。` |
 | **精修学术英语** | `使用 PaperEase 精修下面的 Results，突出关键比较与定量结果，让句子简洁、准确、有力。` |
 | **压缩或翻译** | `使用 PaperEase 将这段中文 Discussion 写成 180 词以内的英文，集中解释主要发现及其意义。` |
@@ -100,7 +104,7 @@
 | **修改后** | “For the tested task, the revised workflow shortened processing time by one-third, from 12 to 8 min.” |
 | **写作提升** | 把两项用时整合为直接比较，量化省时幅度，让研究贡献成为句子的重点。 |
 
-**把证据中的价值写出来**，是 PaperEase 贯穿起草与修订的写作思路。更多练习见[原创练习与工作表](skills/paperease/references/practice.md)。
+**把证据中的价值写出来**，是 PaperEase 贯穿起草与修订的写作思路。更多练习见[修改练习](skills/paperease-v2/references/coaching.md)。
 
 <a id="installation"></a>
 
@@ -116,13 +120,13 @@ git clone https://github.com/Dimzephyr/PaperEase.git
 
 ### 安装到 Codex
 
-将 `skills/paperease` **整个文件夹**复制到技能目录，保留其中的 `references/` 和 `agents/`：
+将 `skills/paperease-v2` **整个文件夹**复制到技能目录，保留其中的 `references/` 和 `agents/`：
 
 | 环境 | 放置位置 |
 |---|---|
-| Windows 默认目录 | `%USERPROFILE%\.codex\skills\paperease` |
-| macOS / Linux 默认目录 | `~/.codex/skills/paperease` |
-| 设置了 `CODEX_HOME` | 该目录下的 `skills/paperease` |
+| Windows 默认目录 | `%USERPROFILE%\.codex\skills\paperease-v2` |
+| macOS / Linux 默认目录 | `~/.codex/skills/paperease-v2` |
+| 设置了 `CODEX_HOME` | 该目录下的 `skills/paperease-v2` |
 
 已有同名技能时先备份，再替换目录。其他支持 `SKILL.md` 的 Agent 可按其技能发现规则放置完整文件夹。
 
@@ -131,13 +135,13 @@ git clone https://github.com/Dimzephyr/PaperEase.git
 打开新的 Codex 会话，输入：
 
 ```text
-使用 $paperease，帮我修改下面的论文段落。
+使用 $paperease-v2，帮我修改下面的论文段落。
 目标：突出关键发现，让结构清楚、表达准确。只输出修改稿。
 
 [在这里粘贴原文]
 ```
 
-技术标识为 `paperease`，入口文件是 [SKILL.md](skills/paperease/SKILL.md)。
+技术标识为 `paperease-v2`，入口文件是 [SKILL.md](skills/paperease-v2/SKILL.md)。
 
 <a id="guides"></a>
 
@@ -145,11 +149,12 @@ git clone https://github.com/Dimzephyr/PaperEase.git
 
 | 指南 | 回答的问题 | 主要内容 |
 |---|---|---|
-| [证据与主张](skills/paperease/references/evidence.md) | 怎样把研究结果转化为有分量的主张？ | 证据解释、定量比较、结论表述 |
-| [文章与段落规划](skills/paperease/references/planning.md) | 怎样安排信息，读者才跟得上？ | 章节任务、段落组织、证据衔接 |
-| [语言判断](skills/paperease/references/language.md) | 怎样把技术含义表达得更准确？ | 时态、语态、限定、指代与逻辑关系 |
-| [修订流程](skills/paperease/references/revision.md) | 当前任务应该怎样改？ | 起草、润色、重组、压缩、翻译与全文审查 |
-| [原创练习与工作表](skills/paperease/references/practice.md) | 怎样练习并理解修改理由？ | 虚构情境、对照示例、可选工作表 |
+| [证据与主张](skills/paperease-v2/references/claims.md) | 怎样把研究结果转化为有分量的主张？ | 证据解释、定量比较、结论表述 |
+| [文章与段落规划](skills/paperease-v2/references/structure.md) | 怎样安排信息，读者才跟得上？ | 章节任务、段落组织、证据衔接 |
+| [语言判断](skills/paperease-v2/references/prose.md) | 怎样把技术含义表达得更准确？ | 时态、语态、限定、指代与逻辑关系 |
+| [修订流程](skills/paperease-v2/references/revision.md) | 当前任务应该怎样改？ | 起草、润色、重组、压缩、翻译与全文审查 |
+| [修改练习](skills/paperease-v2/references/coaching.md) | 怎样练习并理解修改理由？ | 原稿练习、范文对照 |
+| [教材定位](skills/paperease-v2/references/sources.md) | 如何回查写作原则？ | 版次、页码与适用条件 |
 
 <a id="license-and-contributing"></a>
 

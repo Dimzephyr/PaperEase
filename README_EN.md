@@ -1,13 +1,13 @@
 <div align="center">
 
-  <h1>PaperEase</h1>
+  <h1>PaperEase 2.0</h1>
   <h3>Evidence-Guided Research Writing</h3>
   <p><b>Make your research contribution clear and compelling.</b><br>Clarify the contribution · Connect the evidence · Refine academic English</p>
 
   <p>
     <a href="LICENSE"><img alt="License: CC BY-NC 4.0" src="https://img.shields.io/badge/license-CC_BY--NC_4.0-2563eb"></a>
     <a href="#installation"><img alt="Install for Codex" src="https://img.shields.io/badge/agent-Codex-111827"></a>
-    <a href="#guides"><img alt="5 writing guides" src="https://img.shields.io/badge/writing_guides-5-0d9488"></a>
+    <a href="#guides"><img alt="6 writing guides" src="https://img.shields.io/badge/writing_guides-6-0d9488"></a>
     <a href="README.md"><img alt="中文 | English" src="https://img.shields.io/badge/language-中文%20%7C%20English-6366f1"></a>
   </p>
 
@@ -21,6 +21,10 @@
   </p>
 
 </div>
+
+**[Download v2.0.1](https://github.com/Dimzephyr/PaperEase/releases/download/v2.0.1/PaperEase-2.0.1.zip)** · [Writing decisions and examples](skills/paperease-v2/SKILL.md)
+
+Extract the ZIP and copy the entire `paperease-v2` folder into your skills directory. Use `$paperease-v2` to check claims against evidence, tighten prose and preserve important qualifications across revisions. The [original skill](skills/paperease/SKILL.md) remains available as `$paperease`. Both versions can be installed together.
 
 ---
 
@@ -56,11 +60,11 @@ The skill consists of text files, is ready to invoke after installation, and loa
 
 ## 2. Quick start
 
-After installation, provide your materials or draft and name `$paperease` or `PaperEase` in the request:
+After installation, provide your materials or draft and name `$paperease-v2` or `PaperEase` in the request:
 
 | Task | Copyable request |
 |---|---|
-| **Draft an abstract** | `Use $paperease to write an English abstract of no more than 200 words from the materials below. Highlight the main finding and its significance.` |
+| **Draft an abstract** | `Use $paperease-v2 to write an English abstract of no more than 200 words from the materials below. Highlight the main finding and its significance.` |
 | **Reorganize an Introduction** | `Use PaperEase to restructure this Introduction around a clear research question, with existing evidence leading naturally to the contribution.` |
 | **Polish academic English** | `Use PaperEase to refine these Results, emphasizing the key comparisons and quantitative findings in concise, precise prose.` |
 | **Shorten or translate** | `Use PaperEase to turn this Chinese Discussion into no more than 180 English words. Focus on explaining the main findings and their significance.` |
@@ -100,7 +104,7 @@ The following original teaching example uses fictional data:
 | **After** | “For the tested task, the revised workflow shortened processing time by one-third, from 12 to 8 min.” |
 | **Writing improvement** | Combines two timings into a direct comparison, quantifies the time saved, and makes the contribution the sentence's focus. |
 
-**Bring out the value in the evidence:** this principle connects drafting and revision in PaperEase. See [original exercises and worksheets](skills/paperease/references/practice.md) for more practice.
+**Bring out the value in the evidence:** this principle connects drafting and revision in PaperEase. See [guided revision exercises](skills/paperease-v2/references/coaching.md) for more practice.
 
 <a id="installation"></a>
 
@@ -116,13 +120,13 @@ git clone https://github.com/Dimzephyr/PaperEase.git
 
 ### Install in Codex
 
-Copy the **entire** `skills/paperease` folder into your skills directory, retaining `references/` and `agents/`:
+Copy the **entire** `skills/paperease-v2` folder into your skills directory, retaining `references/` and `agents/`:
 
 | Environment | Destination |
 |---|---|
-| Windows default | `%USERPROFILE%\.codex\skills\paperease` |
-| macOS / Linux default | `~/.codex/skills/paperease` |
-| Custom `CODEX_HOME` | `skills/paperease` inside that directory |
+| Windows default | `%USERPROFILE%\.codex\skills\paperease-v2` |
+| macOS / Linux default | `~/.codex/skills/paperease-v2` |
+| Custom `CODEX_HOME` | `skills/paperease-v2` inside that directory |
 
 Back up an existing skill with the same name before replacing it. For other agents that support `SKILL.md`, place the complete folder according to their skill-discovery rules.
 
@@ -131,28 +135,29 @@ Back up an existing skill with the same name before replacing it. For other agen
 Open a new Codex session and enter:
 
 ```text
-Use $paperease to revise the manuscript passage below.
+Use $paperease-v2 to revise the manuscript passage below.
 Highlight the key finding with clear structure and precise expression.
 Return only the revised text.
 
 [Paste the passage here]
 ```
 
-The skill identifier is `paperease`; its entry point is [SKILL.md](skills/paperease/SKILL.md).
+The skill identifier is `paperease-v2`; its entry point is [SKILL.md](skills/paperease-v2/SKILL.md).
 
 <a id="guides"></a>
 
 ## 6. Built-in writing guides
 
-The five guides are written in Chinese.
+The six guides are written in Chinese.
 
 | Guide | Question it addresses | Topics |
 |---|---|---|
-| [Evidence and claims](skills/paperease/references/evidence.md) | How can findings become substantive claims? | Evidence interpretation, quantitative comparisons, conclusion wording |
-| [Article and paragraph planning](skills/paperease/references/planning.md) | How can readers follow the information? | Section functions, paragraph organization, connections between evidence and argument |
-| [Language decisions](skills/paperease/references/language.md) | How can technical meaning be expressed more precisely? | Tense, voice, qualification, reference, logical relationships |
-| [Revision workflow](skills/paperease/references/revision.md) | How should this task be approached? | Drafting, polishing, restructuring, shortening, translation, manuscript review |
-| [Original exercises and worksheets](skills/paperease/references/practice.md) | How can I practice and understand revision decisions? | Fictional scenarios, contrasting examples, optional worksheets |
+| [Evidence and claims](skills/paperease-v2/references/claims.md) | How can findings become substantive claims? | Evidence interpretation, quantitative comparisons, conclusion wording |
+| [Article and paragraph planning](skills/paperease-v2/references/structure.md) | How can readers follow the information? | Section functions, paragraph organization, connections between evidence and argument |
+| [Language decisions](skills/paperease-v2/references/prose.md) | How can technical meaning be expressed more precisely? | Tense, voice, qualification, reference, logical relationships |
+| [Revision workflow](skills/paperease-v2/references/revision.md) | How should this task be approached? | Drafting, polishing, restructuring, shortening, translation, manuscript review |
+| [Guided revision exercises](skills/paperease-v2/references/coaching.md) | How can I practice and understand revision decisions? | Practice on your draft, comparison with model articles |
+| [Source guide](skills/paperease-v2/references/sources.md) | Where can I look up a writing principle? | Editions, page references and exceptions |
 
 <a id="license-and-contributing"></a>
 
